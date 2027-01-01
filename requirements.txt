@@ -1,0 +1,5 @@
+# CPU build of PyTorch (about 130 MB on Windows, 220 MB on Linux). Without the next line, pip on Linux takes the much larger GPU build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+numpy>=1.26
+soundfile>=0.12

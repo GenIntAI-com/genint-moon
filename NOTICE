@@ -1,0 +1,9 @@
+GenInt Moon
+Copyright 2027 GenIntAI
+
+This product includes software and model weights developed by GenIntAI (https://genintai.in).
+
+The model was trained from scratch on speech corpora released under the Creative Commons Attribution 4.0
+International licence: the SYSPIN and SPICOR TTS corpora (SPIRE Lab, Indian Institute of Science, Bengaluru) and
+Svarah (AI4Bharat). See ATTRIBUTION.md for the full credits. No recording of these corpora is contained in this
+distribution.

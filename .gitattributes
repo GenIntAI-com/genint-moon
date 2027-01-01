@@ -1,0 +1,4 @@
+# no line-ending conversion: every file has the same bytes on every machine (see SHA256SUMS)
+* -text
+*.npz binary
+*.wav binary

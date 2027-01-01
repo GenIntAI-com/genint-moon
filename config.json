@@ -1,0 +1,39 @@
+{
+ "name": "genint-moon-hi-en-v0.1",
+ "version": "0.1",
+ "built": "2027-01-01",
+ "languages": [
+  "hi",
+  "en"
+ ],
+ "sample_rate": 16000,
+ "speaker": {
+  "d0": 512,
+  "d2": 384,
+  "blocks1": 1,
+  "blocks2": 2,
+  "dec0": [
+   "conv",
+   "local",
+   "conv",
+   "local",
+   "local"
+  ]
+ },
+ "decoder": {
+  "d": 384,
+  "n_blocks": 8,
+  "mult": 3,
+  "n_fft": 1280,
+  "hop": 320,
+  "delay": 1280,
+  "out_limit_db": -1.0
+ },
+ "tau": {
+  "hi": 0.6,
+  "en": 0.6
+ },
+ "dur": "mean",
+ "loop_limit": 0.12,
+ "carrier_short": []
+}
